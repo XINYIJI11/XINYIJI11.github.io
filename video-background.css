@@ -4,3 +4,24 @@ body.has-video-wallpaper #wallpaper{position:fixed;inset:0;z-index:-3;pointer-ev
 body.has-video-wallpaper .chat-app{position:relative}
 #wallpaper-play-toggle{font-size:13px}
 @media(max-width:600px){#wallpaper-play-toggle{padding:7px;font-size:12px}}
+
+/* Shared reading palette */
+body{--jade:#176755;--paper:rgba(255,254,248,.94);--hairline:rgba(32,88,77,.16)}
+body :is(.sidebar,.threads,.main-shell,.editor-dialog,.chat-app,.lit-paper,.suggestion,.theme-card){border-color:var(--hairline);box-shadow:0 10px 34px #102e3012}
+body :is(.page-heading h1,.brand strong,#note-title,.dialog-title h2){font-family:Georgia,'Songti SC','SimSun',serif;letter-spacing:.04em;color:#183f39}
+body :is(.card,.lit-paper,.suggestion,.theme-card){border-radius:17px;border:1px solid var(--hairline);transition:box-shadow .18s,border-color .18s}
+body :is(.card,.lit-paper,.suggestion):hover{border-color:#669a89;box-shadow:0 6px 22px #22493a20}
+body :is(.primary,.nav-item.active,.filter.active){background:linear-gradient(115deg,#15594d,#267966);color:white}
+body :is(.topbar,.editor-tools){border-bottom:1px solid var(--hairline)}
+body .editor-tools{padding:9px 15px;gap:8px;background:#f5f8f4}
+body .editor-tools button{width:auto;min-width:30px;padding:0 8px;white-space:nowrap}
+body .editor-tools [data-format=highlight]{background:#ffeda6;color:#644708}
+body .editor-tools [data-format=unmark]{border:1px solid #b6ccc3;color:#205947;background:white}
+body #rich-note,body #markdown-preview{font-size:16px;line-height:1.95;padding:clamp(16px,3vw,40px);background:var(--paper);color:#243f39}
+body #rich-note mark{color:inherit;background:#ffe68c;border-radius:3px}
+body .note-safety button{background:#f8faf7;border-color:#bdd1c8;color:#235347;box-shadow:0 2px 9px #102e3012}
+body:not(.account-ready) .note-safety{display:none}
+body :is(.message,.composer,.lit-brief,.chat-app .threads){border-color:var(--hairline);border-radius:18px}
+body :focus-visible{outline:2px solid #297967;outline-offset:2px}
+@media(max-width:650px){body .editor-tools{max-height:25vh;overflow:auto}body .main-shell{padding-bottom:56px}}
+
