@@ -25,3 +25,15 @@ body :is(.message,.composer,.lit-brief,.chat-app .threads){border-color:var(--ha
 body :focus-visible{outline:2px solid #297967;outline-offset:2px}
 @media(max-width:650px){body .editor-tools{max-height:25vh;overflow:auto}body .main-shell{padding-bottom:56px}}
 
+.search-results{display:grid;gap:10px}
+.search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 14px;text-align:left;padding:17px 22px;background:#fffef9f2;color:#214a42;border:1px solid #b9cec5;border-radius:14px;overflow-wrap:anywhere;line-height:1.65}
+.search-row:hover{border-color:#287365;background:#f7fff9}
+.search-row small{color:#43685e}.search-row span{grid-column:1/-1;font-size:14px;color:#47605c}
+.search-row mark,::highlight(find-all){background-color:#ffec98;color:#342b14}
+::highlight(find-current){background-color:#096353;color:white}
+.note-find:not([hidden]){display:flex;align-items:center;gap:6px;padding:7px 14px;background:#edf6f2;border-bottom:1px solid #c1d8cf}
+.note-find input{flex:1;min-width:0;border-radius:8px;padding:7px 10px;border:1px solid #94b5a8;background:white;color:#123d33}
+.note-find output{font-size:13px;color:#365d52;white-space:nowrap}
+.note-find button{background:white;color:#245247;padding:6px 10px;border-radius:7px;border:1px solid #ccddd7}
+.note-find button:disabled{opacity:.45}
+
